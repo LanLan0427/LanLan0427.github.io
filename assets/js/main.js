@@ -49,34 +49,55 @@ document.addEventListener('DOMContentLoaded', () => {
             navContact: '聯絡方式',
             heroBtn: '查看作品',
             aboutTitle: '關於我',
-            aboutText: '<strong class="about-greeting">Hi, I\'m LanLan! 👋</strong><br><br>我是一名熱衷於探索 <strong class="highlight-purple">AI Agent</strong> 與 <strong class="highlight-purple">Blockchain / Web3</strong> 領域的開發者。<br>我的目標是將先進的 AI 技術與去中心化智能合約結合，創造出具有自主決策能力的鏈上智慧應用與交易系統。<br><br>從 <strong class="highlight-cyan">AI 智能代幣分析 (Tw_Stock_Degen)</strong> 到 <strong class="highlight-cyan">DeFi 模擬交易機器人 (Paper_Degen)</strong>，我一直在跨領域的技術邊界上挑戰自我。',
+            aboutText: '<strong class="about-greeting">Hi, I\'m LanLan（陳致愷）! 👋</strong><br><br>我是一名軟體工程師，經歷橫跨 <strong class="highlight-purple">AI 應用</strong>、<strong class="highlight-purple">實體機械臂模仿學習</strong> 與 <strong class="highlight-purple">全端工作流程系統</strong>。<br>我喜歡追查資料如何流動、模型如何接入系統，以及錯誤發生在哪個環節，也越來越在意使用者如何理解與運用系統的輸出。<br><br>雲科大資管系畢業後，我即將進入 <strong class="highlight-cyan">中興大學資管所</strong>，研究生成式 AI 摘要如何「有憑有據」，讓使用者能更有效率地查核。',
+            researchTitle: '研究興趣',
+            researchNote: '碩士班研究規劃',
+            researchHeadline: '生成式 AI 摘要的證據對齊與呈現',
+            researchDesc: 'AI 摘要「有附引用」不等於「說得對」。我想把摘要拆成可以逐項查核的主張，配對回原文片段並標示支持程度，再用對照實驗檢驗：這樣做能否提高內容的正確性，並幫助使用者更快、更準地查核資格與期限等關鍵條件。',
             eduTitle: '學歷與研究',
+            nchu: '國立中興大學 (NCHU)',
+            nchuDept: '碩士班 | 資訊管理學系',
+            badgeIncoming: '即將入學',
             yuntech: '國立雲林科技大學 (YunTech)',
-            yuntechDept: '二技部 | 資訊管理系',
-            yuntechThesis: '畢業專題：結合影像辨識與自然語言控制多模態機械臂系統',
-            yuntechDesc: '開發整合 <strong>聽(ASR)、想(NLP)、看(CV)、動(ACT)、說(TTS)</strong> 的五感多模態系統。<br>實現「出一張嘴」即可能直覺控制機械手臂進行精確抓取與放置任務。',
-            yuntechDetail1: '<strong>核心架構：</strong>獨創 5-Thread Pipeline 多執行緒並行處理機制。',
-            yuntechDetail2: '<strong>AI 模型：</strong>SenseVoice (語音識別), YOLOv8 (物件偵測), LeRobot ACT (模仿學習)。',
-            yuntechDetail3: '<strong>成效：</strong>語音辨識率 >92%，動作執行成功率 >80%，系統響應 <2.8秒。',
+            yuntechDept: '二技部 | 資訊管理系 (2024–2026)',
+            yuntechGpa: 'GPA 3.77 · 班排、系排 10/53（前 18.87%）',
+            yuntechThesis: '團隊畢業專題：結合影像辨識與自然語言控制多模態機械臂系統',
+            yuntechDesc: '讓使用者用語音指定目標，由視覺模組確認物件，再控制 <strong>SO-101</strong> 機械臂完成抓取與放置。成果為受控環境下的專題原型。',
+            yuntechDetail1: '<strong>我的分工：</strong>機械臂硬體操作、環境部署、Leader／Follower 示範資料錄製，以及 LeRobot ACT 模仿學習訓練與實機驗證。',
+            yuntechDetail2: '<strong>團隊模組：</strong>SenseVoice 語音辨識、意圖解析、YOLOv8n 物件辨識與 Web UI。',
+            yuntechDetail3: '<strong>團隊測試結果：</strong>語音辨識 92%、意圖理解 96%（各 50 句）；抓筆任務 8/10 成功；指令結束到動作開始平均 2.8 秒。',
+            yuntechVideo: '團隊操作影片 ->',
             nutc: '國立臺中科技大學 (NUTC)',
-            nutcDept: '五專部 | 資訊管理系',
+            nutcDept: '五專部 | 資訊管理科 (2019–2024)',
             nutcThesis: '畢業專題：VR 於國中生物課程之教學應用',
-            nutcDesc: '開發沉浸式 VR 教材，透過虛擬實境將抽象的神經傳導過程具象化，獲選為教育部虛擬實境教學應用計畫成果。',
+            nutcDesc: '以 3D 模型、互動體驗與單元測驗，把抽象的神經傳導過程變成可操作的 VR 教材。我是共同作者之一，負責六個單元中前三單元（受器與動器、神經元、中樞神經）的程式。教材收錄於教育部 VR／AR 教材開發計畫（112-V12），並上架教育大市集。',
             badgeExhibit: '展出',
-            exhibitText: '2023 臺北世貿教育科技展',
+            exhibitText: '2023 臺灣教育科技展 (2023.11)',
             badgeExp: '經歷',
             expText: '北新國中試教體驗 (2023.11)',
             expDesc: '帶領學生體驗新興科技與 VR 虛擬實境應用，啟發學生對科技學習的興趣。',
             eduLinkText: '教育大市集作品頁面 ->',
             workTitle: '工作經歷',
-            workCompany: '神奕科技有限公司 (Shenyi Tech)',
-            workRole: '實習工程師',
-            workItem1: '<strong>VR 場域建置：</strong>負責台科大、致理科大等多所院校的 VR 頭盔架設與環境部署 (HTC Vive, Meta Quest 3)。',
-            workItem2: '<strong>技術支援：</strong>協助客戶進行軟硬體驅動安裝、中控設置與圖傳設備除錯。',
-            workItem3: '<strong>教育訓練：</strong>擔任凱比機器人與 Rokoko 動捕設備的教育訓練講師。',
-            workItem4: '<strong>專案執行：</strong>參與富春國小飛行模擬器設置與勝利國中 Insta360 環景拍攝專案。',
+            work1Company: '上海鷹角網絡科技有限公司 (Hypergryph)',
+            work1Role: '產品運營實習 · 2026/07 – 2026/08 · 上海',
+            work1Item1: '以專案團隊成員身分，參與企業內部流程與資訊化產品的功能跟進與實作。',
+            work1Item2: '使用 <strong>React Flow、Fastify、Prisma、SQLite</strong>，把流程需求轉成可操作的介面與資料結構。',
+            work1Item3: '實作時同時考量使用者角色、維護與營運成本。',
+            workCompany: '神奕教育有限公司 (Vitality Education Technology)',
+            workRole: '實習工程師 · 2024/02 – 2024/06',
+            workItem1: '<strong>VR 場域建置：</strong>負責台科大、致理科大等多所院校的 VR 頭顯架設與環境部署（VIVE Focus 3、VIVE XR Elite、Meta Quest 3）。',
+            workItem2: '<strong>技術支援：</strong>協助客戶進行軟硬體驅動安裝、中控與投影設定，以及現場排錯。',
+            workItem3: '<strong>教育訓練：</strong>擔任凱比機器人與 Rokoko 動捕設備的教育訓練講師，並協助國考系統的操作訓練。',
+            workItem4: '<strong>專案執行：</strong>參與富春國小飛行模擬器設置、勝利國中 Insta360 環景拍攝與 3DVista 內容製作。',
             skillsTitle: '技能圖譜',
             projectsTitle: '專案作品',
+            projTMDesc: '整合台灣氣象、空氣品質、地震、水庫、電力與交通資訊的地圖看板。',
+            projTMF1: '以 World Monitor 開源專案為基礎進行在地化二次開發，保留原專案授權',
+            projTMF2: 'API 代理、快取與失效保護，處理格式各異的資料來源',
+            projSuiDesc: 'Sui 測試鏈上的刮刮樂應用。',
+            projSuiF1: '買票、揭曉、兌獎與管理功能串成完整流程',
+            projSuiF2: 'React + TypeScript 前端整合 Move 智能合約',
+            projSuiF3: '目前為測試鏈示範',
             proj1Desc: '自動化技術新聞聚合器與 Discord 機器人。',
             proj1F1: '監控 Gmail 並自動分類 (AI, Web3, DevOps)',
             proj1F2: '串接 Google Gemini 2.5 Flash 生成中文摘要',
@@ -95,7 +116,7 @@ document.addEventListener('DOMContentLoaded', () => {
             proj4F3: '專為台灣散戶設計的互動式「地下投顧」',
             proj5Desc: '基於 opBNB 的 AI 驅動虛擬交易 Discord 機器人，先後 <strong class="highlight-purple">參與</strong> 了 <strong class="highlight-purple">BNB Hack: Online Edition</strong> 與 <strong class="highlight-purple">UK AI Agent Hackathon EP4 x OpenClaw</strong>。',
             proj5F1: '串接 <strong>Google Gemini AI</strong>，提供幽默毒舌風格的即時市場洞察。',
-            proj5F2: '結合 <strong>opBNB</strong> 鏈上聲譽系統，安全存儲交易者投資回報率 (ROI)。',
+            proj5F2: '結合 <strong>opBNB 測試鏈</strong>排行榜，記錄交易者的投資報酬率 (ROI)。',
             proj5F3: '透過 <strong>ccxt (Binance API)</strong> 獲取即時 K 線報價，提供社交化的無風險交易練習。',
             viewGithub: 'GitHub 原始碼',
             viewBuidl: '查看 BUIDL',
@@ -103,13 +124,31 @@ document.addEventListener('DOMContentLoaded', () => {
             exploreTitle: '探索更多',
             exploreDesc: '前往 GitHub 查看更多專案與實驗性代碼。',
             exploreBtn: '前往 GitHub',
+            certsTitle: '證照與進修',
+            cert1: 'TQC+ 程式語言 Python 3',
+            cert1Issuer: '電腦技能基金會',
+            cert3: '網頁設計丙級技術士',
+            cert3Issuer: '勞動部',
+            cert4: '資訊安全管理系統實務課程 (30 小時)',
+            cert4Issuer: '國立臺中科技大學',
+            cert2Issuer: 'Google for Education · 有效至 2028',
+            cert5: '青年 AI 實戰養成班：服務業品牌營運與智慧行銷 AI 人才培訓班 (264 小時，已結訓)',
+            cert5Issuer: '經濟部商業發展署（委託國立中興大學辦理）· 2026/09 – 11',
             navDevLog: '開發日誌',
             devlogTitle: '開發日誌',
-            log1: 'Sim2Real 差距縮減分析於 <span class="highlight-cyan">Isaac Sim 4.0</span>',
-            log2: 'LeRobot ACT 模型訓練完成 (成功率: 82%)',
-            log3: '整合 <span class="highlight-purple">SenseVoice</span> 實現多語言語音識別支援',
-            log4: '解決 6-DOF 機械臂逆向運動學奇異點問題',
+            log1: '個人網站搬到新網域 <span class="highlight-cyan">jhihkaichen.dev</span>',
+            log2: '完成中興資管碩士班甄試書審資料',
+            log4: '完成 264 小時 AI 人才培訓班，取得經濟部商業發展署培訓證書',
+            log8: '通過 <span class="highlight-cyan">Certiport Generative AI Foundations</span> 認證',
+            log5: '完成 <span class="highlight-purple">鷹角網絡</span> 產品運營實習',
+            log6: '雲科大資管系畢業',
+            log7: '團隊機械臂專題完成系統測試：抓筆任務 8/10 成功',
             eventsTitle: '社群與活動',
+            eventDDTitle: '《Dylan Dog - The Full Moon Nights》繁體中文本地化',
+            eventDDOrg: 'BrocantyGames · 志願譯者',
+            eventDDDesc: '將點擊式冒險遊戲的英文文本譯為繁體中文，依遊戲情境維持用語與語意一致，譯稿已交付開發者。',
+            eventDDDate: '已交稿',
+            eventThread: '招募討論串',
             event1Title: 'Build with AI: Taichung AI Studio',
             event1Org: 'Google Developer Groups (GDG) Taichung',
             event2Title: '第九屆《Hit AI & Blockchain》人工智慧暨區塊鏈產業高峰會',
@@ -130,34 +169,55 @@ document.addEventListener('DOMContentLoaded', () => {
             navContact: 'Contact',
             heroBtn: 'View My Work',
             aboutTitle: 'About Me',
-            aboutText: '<strong class="about-greeting">Hi, I\'m LanLan! 👋</strong><br><br>I\'m a developer passionate about <strong class="highlight-purple">AI Agents</strong> and <strong class="highlight-purple">Blockchain / Web3</strong>.<br>My goal is to combine advanced AI technologies with decentralized smart contracts to create intelligent on-chain applications and autonomous trading systems.<br><br>From <strong class="highlight-cyan">AI Token Analysis (Tw_Stock_Degen)</strong> to <strong class="highlight-cyan">DeFi Paper Trading Bots (Paper_Degen)</strong>, I\'m constantly pushing the boundaries across disciplines.',
+            aboutText: '<strong class="about-greeting">Hi, I\'m LanLan (Jhih-Kai Chen)! 👋</strong><br><br>I\'m a software engineer working across <strong class="highlight-purple">AI applications</strong>, <strong class="highlight-purple">physical-robot imitation learning</strong>, and <strong class="highlight-purple">full-stack workflow systems</strong>.<br>I like tracing how data flows, how models plug into systems, and where things break, and I care more and more about how people understand and use what a system outputs.<br><br>After graduating from YunTech in Information Management, I\'m heading to <strong class="highlight-cyan">NCHU\'s MIS graduate program</strong> to study how generative AI summaries can stay grounded in their sources, so people can verify them faster.',
+            researchTitle: 'Research Interests',
+            researchNote: 'Planned M.S. research',
+            researchHeadline: 'Evidence Alignment for Generative AI Summaries',
+            researchDesc: 'A summary with citations is not necessarily a correct one. I plan to break summaries into checkable claims, align each claim with source passages and its level of support, and then run controlled experiments: does this improve factual support, and does it help people check key conditions such as eligibility and deadlines faster and more accurately?',
             eduTitle: 'Education & Research',
+            nchu: 'National Chung Hsing University (NCHU)',
+            nchuDept: 'M.S. | Information Management',
+            badgeIncoming: 'Incoming',
             yuntech: 'National Yunlin University of Sci. & Tech. (YunTech)',
-            yuntechDept: 'B.S. | Information Management',
-            yuntechThesis: 'Thesis: Multimodal Robotic Arm System with Vision & NLP Control',
-            yuntechDesc: 'Developed an integrated five-sense multimodal system: <strong>Listen (ASR), Think (NLP), See (CV), Act (ACT), Speak (TTS)</strong>.<br>Enabling intuitive voice-controlled robotic arm for precise pick-and-place tasks.',
-            yuntechDetail1: '<strong>Architecture:</strong> Original 5-Thread Pipeline for parallel processing.',
-            yuntechDetail2: '<strong>AI Models:</strong> SenseVoice (ASR), YOLOv8 (Object Detection), LeRobot ACT (Imitation Learning).',
-            yuntechDetail3: '<strong>Results:</strong> Speech recognition >92%, Action success >80%, Response <2.8s.',
+            yuntechDept: 'B.S. | Information Management (2024–2026)',
+            yuntechGpa: 'GPA 3.77 · Class & department rank 10/53 (top 18.87%)',
+            yuntechThesis: 'Team Capstone: Multimodal Robotic Arm with Vision & Natural-Language Control',
+            yuntechDesc: 'Users name a target by voice, a vision module confirms the object, and an <strong>SO-101</strong> arm performs the pick-and-place. A prototype tested in a controlled environment.',
+            yuntechDetail1: '<strong>My role:</strong> Robot hardware operation, environment deployment, Leader/Follower demonstration recording, and LeRobot ACT imitation-learning training with real-robot validation.',
+            yuntechDetail2: '<strong>Team modules:</strong> SenseVoice ASR, intent parsing, YOLOv8n object detection, and the Web UI.',
+            yuntechDetail3: '<strong>Team test results:</strong> 92% speech recognition and 96% intent accuracy (50 utterances each); 8/10 successful pen grasps; 2.8 s mean from end of command to motion onset.',
+            yuntechVideo: 'Team demo video ->',
             nutc: 'National Taichung University of Sci. & Tech. (NUTC)',
-            nutcDept: 'Associate Degree | Information Management',
-            nutcThesis: 'Thesis: VR Application in Junior High Biology Education',
-            nutcDesc: 'Developed immersive VR courseware to visualize abstract neural transmission processes. Selected by the Ministry of Education VR Teaching Initiative.',
+            nutcDept: 'Associate Degree | Information Management (2019–2024)',
+            nutcThesis: 'Capstone: VR for Junior High Biology',
+            nutcDesc: 'VR courseware that turns abstract neural transmission into hands-on 3D interaction with unit quizzes. As a co-author, I programmed the first three of six units (receptors & effectors, neurons, central nervous system). Part of the Ministry of Education VR/AR courseware program (112-V12) and listed on the MOE Education Marketplace.',
             badgeExhibit: 'Exhibited',
-            exhibitText: '2023 Taipei EdTech Exhibition',
+            exhibitText: '2023 Taiwan EdTech Expo (Nov 2023)',
             badgeExp: 'Experience',
             expText: 'Beixin Junior High — Teaching Demo (2023.11)',
             expDesc: 'Led students in hands-on VR experiences, inspiring interest in technology and learning.',
             eduLinkText: 'Education Marketplace ->',
             workTitle: 'Work Experience',
-            workCompany: 'Shenyi Technology Co., Ltd.',
-            workRole: 'Intern Engineer',
-            workItem1: '<strong>VR Deployment:</strong> Set up VR headsets and environments at multiple universities (HTC Vive, Meta Quest 3).',
-            workItem2: '<strong>Technical Support:</strong> Driver installation, central control setup, and video transmission debugging.',
-            workItem3: '<strong>Training:</strong> Instructor for Kebbi Air Robot and Rokoko motion capture equipment.',
-            workItem4: '<strong>Project Execution:</strong> Flight simulator setup and Insta360 panoramic shooting projects.',
+            work1Company: 'Hypergryph',
+            work1Role: 'Product Operations Intern · Jul – Aug 2026 · Shanghai',
+            work1Item1: 'Contributed to internal workflow and information-system products as a member of the project team.',
+            work1Item2: 'Used <strong>React Flow, Fastify, Prisma, and SQLite</strong> to turn workflow requirements into interfaces and data structures.',
+            work1Item3: 'Considered user roles, maintenance, and operating costs while implementing features.',
+            workCompany: 'Vitality Education Technology Co., Ltd.',
+            workRole: 'Engineering Intern · Feb – Jun 2024',
+            workItem1: '<strong>VR Deployment:</strong> Set up VR headsets and environments at multiple universities (VIVE Focus 3, VIVE XR Elite, Meta Quest 3).',
+            workItem2: '<strong>Technical Support:</strong> Driver installation, central control and projection setup, and on-site troubleshooting.',
+            workItem3: '<strong>Training:</strong> Instructor for the Kebbi robot and Rokoko motion capture equipment; assisted with exam-system operation training.',
+            workItem4: '<strong>Project Execution:</strong> Flight simulator setup, Insta360 panoramic shooting, and 3DVista content creation.',
             skillsTitle: 'Skills Sphere',
             projectsTitle: 'Projects',
+            projTMDesc: 'A map dashboard bringing together Taiwan weather, air quality, earthquakes, reservoirs, power, and traffic data.',
+            projTMF1: 'Localized fork of the open-source World Monitor, with upstream attribution kept',
+            projTMF2: 'API proxying, caching, and failure handling for heterogeneous data sources',
+            projSuiDesc: 'A scratch-card lottery dApp on the Sui testnet.',
+            projSuiF1: 'Ticket purchase, reveal, prize claim, and admin tools in one flow',
+            projSuiF2: 'React + TypeScript front end wired to Move smart contracts',
+            projSuiF3: 'Testnet demo',
             proj1Desc: 'Automated tech news aggregator & Discord bot.',
             proj1F1: 'Monitors Gmail and auto-categorizes (AI, Web3, DevOps)',
             proj1F2: 'Integrates Google Gemini 2.5 Flash for Chinese summaries',
@@ -176,7 +236,7 @@ document.addEventListener('DOMContentLoaded', () => {
             proj4F3: 'Interactive "underground advisor" for retail investors',
             proj5Desc: 'AI-driven mock trading Discord bot on opBNB, a participant in both <strong class="highlight-purple">BNB Hack: Online Edition</strong> and <strong class="highlight-purple">UK AI Agent Hackathon EP4 x OpenClaw</strong>.',
             proj5F1: 'Powered by <strong>Google Gemini AI</strong> for sharp, humorous, and real-time market insights.',
-            proj5F2: 'Integrated with <strong>opBNB</strong> on-chain reputation system to securely store player ROI.',
+            proj5F2: 'An <strong>opBNB testnet</strong> leaderboard records each trader\'s ROI.',
             proj5F3: 'Real-time market data via <strong>ccxt (Binance API)</strong> for a socialized risk-free trading experience.',
             viewGithub: 'View on GitHub',
             viewBuidl: 'View BUIDL',
@@ -184,13 +244,31 @@ document.addEventListener('DOMContentLoaded', () => {
             exploreTitle: 'Explore More',
             exploreDesc: 'Check out more projects and experimental code on GitHub.',
             exploreBtn: 'Visit GitHub',
+            certsTitle: 'Certifications & Training',
+            cert1: 'TQC+ Programming Language: Python 3',
+            cert1Issuer: 'Computer Skills Foundation (CSF)',
+            cert3: 'Web Design Technician, Level C',
+            cert3Issuer: 'Ministry of Labor, Taiwan',
+            cert4: 'ISMS Practice Course (30 hrs)',
+            cert4Issuer: 'National Taichung University of Sci. & Tech.',
+            cert2Issuer: 'Google for Education · Valid through 2028',
+            cert5: 'Youth AI Practicum: Service Brand Operations & Smart Marketing AI Training (264 hrs, completed)',
+            cert5Issuer: 'MOEA Administration of Commerce (run by NCHU) · Sep – Nov 2026',
             navDevLog: 'DevLog',
             devlogTitle: 'DevLog',
-            log1: 'Sim2Real gap reduction analysis in <span class="highlight-cyan">Isaac Sim 4.0</span>',
-            log2: 'LeRobot ACT model training finished (Success Rate: 82%)',
-            log3: 'Integrated <span class="highlight-purple">SenseVoice</span> for multilingual ASR support',
-            log4: 'Resolved inverse kinematics singularity issue on 6-DOF arm',
+            log1: 'Moved this site to <span class="highlight-cyan">jhihkaichen.dev</span>',
+            log2: 'Submitted my application to the NCHU MIS M.S. program',
+            log4: 'Completed a 264-hour AI training program and received the MOEA certificate',
+            log8: 'Earned the <span class="highlight-cyan">Certiport Generative AI Foundations</span> certification',
+            log5: 'Finished my product operations internship at <span class="highlight-purple">Hypergryph</span>',
+            log6: 'Graduated from YunTech (Information Management)',
+            log7: 'Team robotic-arm capstone passed system tests: 8/10 pen grasps',
             eventsTitle: 'Community & Events',
+            eventDDTitle: 'Dylan Dog – The Full Moon Nights: Traditional Chinese Localization',
+            eventDDOrg: 'BrocantyGames · Volunteer translator',
+            eventDDDesc: 'Translated the English script of a point-and-click adventure game into Traditional Chinese, keeping terms and tone consistent with the game\'s context. The translation has been delivered to the developer.',
+            eventDDDate: 'Delivered',
+            eventThread: 'Recruiting Thread',
             event1Title: 'Build with AI: Taichung AI Studio',
             event1Org: 'Google Developer Groups (GDG) Taichung',
             event2Title: '9th Hit AI & Blockchain Summit',
@@ -209,15 +287,15 @@ document.addEventListener('DOMContentLoaded', () => {
     const typewriterPhrases = {
         zh: [
             '歡迎來到我的數位空間。',
-            '我用 Python 打造 AI 應用。',
-            '我開發智能合約與 DApp。',
-            '我探索 Agentic AI 與 Web3。'
+            '我打造 AI 應用與全端系統。',
+            '我用模仿學習訓練真實機械臂。',
+            '我研究如何讓 AI 摘要有憑有據。'
         ],
         en: [
             'Welcome to my digital space.',
-            'I build AI apps with Python.',
-            'I create Smart Contracts & DApps.',
-            'I explore Agentic AI & Web3.'
+            'I build AI apps & full-stack systems.',
+            'I train real robot arms by imitation.',
+            'I study how to keep AI summaries grounded.'
         ]
     };
 
@@ -455,7 +533,7 @@ document.addEventListener('DOMContentLoaded', () => {
             '',
             ' <span class="terminal-dim">╔══════════════════════════════════════╗</span>',
             ' <span class="terminal-dim">║</span>&nbsp;&nbsp;<span class="terminal-cyan">LanLanOS v2.0</span> - Personal Terminal&nbsp;&nbsp;&nbsp;<span class="terminal-dim">║</span>',
-            ' <span class="terminal-dim">║</span>&nbsp;&nbsp;<span class="terminal-purple">AI Agent & Blockchain Developer</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="terminal-dim">║</span>',
+            ' <span class="terminal-dim">║</span>&nbsp;&nbsp;<span class="terminal-purple">AI · Robotics · Full-stack Systems</span>&nbsp;&nbsp;<span class="terminal-dim">║</span>',
             ' <span class="terminal-dim">╚══════════════════════════════════════╝</span>',
             '',
             ' Type <span class="cmd">help</span> to see available commands.',
@@ -506,27 +584,32 @@ document.addEventListener('DOMContentLoaded', () => {
             'about': () => {
                 return [
                     '<span class="terminal-cyan">┌─ About Me ──────────────────────┐</span>',
-                    '  Hi! I\'m <span class="terminal-cyan">LanLan</span> 👋',
-                    '  An <span class="terminal-purple">AI Agent & Web3</span> Developer.',
-                    '  Focusing on Smart Contracts, DApps,',
-                    '  and Autonomous AI Trading Bots.',
+                    '  Hi! I\'m <span class="terminal-cyan">LanLan</span> (Jhih-Kai Chen) 👋',
+                    '  A <span class="terminal-purple">Software Engineer</span> working on',
+                    '  AI apps, robot imitation learning,',
+                    '  and full-stack workflow systems.',
+                    '  Next: <span class="terminal-cyan">NCHU MIS</span> — grounded AI summaries.',
                     '<span class="terminal-cyan">└─────────────────────────────────┘</span>',
                 ].join('<br>');
             },
             'skills': () => {
                 return [
                     '<span class="terminal-cyan">┌─ Tech Stack ────────────────────┐</span>',
-                    '  <span class="terminal-dim">Languages:</span>  Python, JavaScript, Solidity',
-                    '  <span class="terminal-dim">Web3/DeFi:</span>  Smart Contracts, Web3.js',
-                    '  <span class="terminal-dim">AI/Agents:</span>  Gemini API, LangChain',
-                    '  <span class="terminal-dim">Backend:  </span>  FastAPI, Node.js',
-                    '  <span class="terminal-dim">Tools:    </span>  Git, Docker, Linux',
+                    '  <span class="terminal-dim">Languages:</span>  Python, TypeScript, C#, SQL',
+                    '  <span class="terminal-dim">Web:      </span>  React, Fastify, Prisma, SQLite',
+                    '  <span class="terminal-dim">AI/Robots:</span>  PyTorch, LeRobot ACT, Gemini API',
+                    '  <span class="terminal-dim">Web3:     </span>  Move, Solidity',
+                    '  <span class="terminal-dim">Tools:    </span>  Git, Docker, GitHub Actions',
                     '<span class="terminal-cyan">└─────────────────────────────────┘</span>',
                 ].join('<br>');
             },
             'projects': () => {
                 return [
                     '<span class="terminal-cyan">┌─ Projects ──────────────────────┐</span>',
+                    '  <span class="terminal-purple">▸</span> <span class="cmd">Taiwan Monitor</span>',
+                    '    Taiwan open data → map dashboard',
+                    '  <span class="terminal-purple">▸</span> <span class="cmd">Sui Taiwan Lottery</span>',
+                    '    React + Move → testnet scratch cards',
                     '  <span class="terminal-purple">▸</span> <span class="cmd">AI Tech News Bot</span>',
                     '    Gmail → Gemini AI → Discord',
                     '  <span class="terminal-purple">▸</span> <span class="cmd">TaiwanWeatherBot</span>',
@@ -535,8 +618,8 @@ document.addEventListener('DOMContentLoaded', () => {
                     '    TWSE API → Gemini AI → Line Bot',
                     '  <span class="terminal-purple">▸</span> <span class="cmd">Paper_Degen</span>',
                     '    BNB Hackathon → AI Crypto Paper Trading',
-                    '  <span class="terminal-purple">▸</span> <span class="cmd">Multimodal Robotic Arm</span>',
-                    '    ASR + NLP + CV + ACT + TTS',
+                    '  <span class="terminal-purple">▸</span> <span class="cmd">Multimodal Robotic Arm</span> (team)',
+                    '    My part: ACT imitation learning on SO-101',
                     '<span class="terminal-cyan">└─────────────────────────────────┘</span>',
                     '',
                     '  → <a href="#projects" style="color: var(--primary-color)">View full projects section</a>',
@@ -545,20 +628,26 @@ document.addEventListener('DOMContentLoaded', () => {
             'education': () => {
                 return [
                     '<span class="terminal-cyan">┌─ Education ─────────────────────┐</span>',
+                    '  <span class="terminal-purple">▸</span> <span class="cmd">NCHU</span> — M.S. Info Management <span class="terminal-cyan">[incoming]</span>',
+                    '',
                     '  <span class="terminal-purple">▸</span> <span class="cmd">YunTech</span> — B.S. Info Management',
-                    '    Thesis: Multimodal Robotic Arm',
-                    '    (5-Thread: ASR, NLP, CV, ACT, TTS)',
+                    '    GPA 3.77 · Team capstone: Robotic Arm',
+                    '    My part: SO-101 demos + LeRobot ACT',
                     '',
                     '  <span class="terminal-purple">▸</span> <span class="cmd">NUTC</span> — Associate, Info Management',
-                    '    Thesis: VR Biology Teaching App',
-                    '    📍 2023 Taipei EdTech Exhibition',
+                    '    Capstone: VR Biology Courseware',
+                    '    📍 2023 Taiwan EdTech Expo',
                     '<span class="terminal-cyan">└─────────────────────────────────┘</span>',
                 ].join('<br>');
             },
             'experience': () => {
                 return [
                     '<span class="terminal-cyan">┌─ Experience ────────────────────┐</span>',
-                    '  <span class="terminal-purple">▸</span> <span class="cmd">Shenyi Technology</span> (Intern)',
+                    '  <span class="terminal-purple">▸</span> <span class="cmd">Hypergryph</span> (2026, Intern)',
+                    '    Product Operations',
+                    '    • React Flow, Fastify, Prisma, SQLite',
+                    '',
+                    '  <span class="terminal-purple">▸</span> <span class="cmd">Vitality Education Tech</span> (2024, Intern)',
                     '    VR Field Engineer / Tech Support',
                     '    • Multi-campus VR deployment',
                     '    • Kebbi Robot & Rokoko Instructor',
@@ -569,6 +658,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 return [
                     '<span class="terminal-cyan">┌─ Contact ───────────────────────┐</span>',
                     '  <span class="terminal-dim">GitHub:</span>   <a href="https://github.com/LanLan0427" target="_blank" style="color: var(--primary-color)">@LanLan0427</a>',
+                    '  <span class="terminal-dim">LinkedIn:</span> <a href="https://www.linkedin.com/in/jhih-kai-chen" target="_blank" style="color: var(--primary-color)">jhih-kai-chen</a>',
                     '  <span class="terminal-dim">Discord:</span>  lanlan0427',
                     '<span class="terminal-cyan">└─────────────────────────────────┘</span>',
                 ].join('<br>');
@@ -692,10 +782,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const tagCloudContainer = document.getElementById('tagcloud-container');
     if (tagCloudContainer) {
         const myTags = [
-            'Python', 'Solidity', 'Web3.js', 'Smart Contract',
-            'DeFi', 'Agentic AI', 'Gemini API', 'LangChain',
-            'Discord.js', 'LineBot API', 'Git', 'Docker',
-            'Linux', 'React', 'FastAPI', 'Node.js'
+            'Python', 'TypeScript', 'JavaScript', 'C#',
+            'SQL', 'React', 'React Flow', 'Fastify',
+            'Prisma', 'SQLite', 'PyTorch', 'LeRobot ACT',
+            'Gemini API', 'Move', 'Solidity', 'Unity 3D',
+            'Discord Bot', 'LINE Bot', 'Docker', 'Git'
         ];
 
         // Config for TagCloud
@@ -857,12 +948,12 @@ document.addEventListener('DOMContentLoaded', () => {
         const cacheKey = 'github_devlog_cache_v2';
         const cacheTime = 60 * 60 * 1000; // 1 hour cache
 
+        // The hand-written milestones in index.html always stay; recent GitHub pushes
+        // are appended below them, just above the blinking cursor line.
         const renderDevLog = (logs) => {
             if (!logs || logs.length === 0) return;
 
-            const cursorHtml = `<div class="log-entry flash-cursor" style="margin-top: 1rem;">
-                                    <span class="cmd">➜</span> <span class="cursor">_</span>
-                                </div>`;
+            devLogContent.querySelector('.devlog-github')?.remove();
 
             const logsHtml = logs.map(log => `
                 <div class="log-entry">
@@ -872,11 +963,16 @@ document.addEventListener('DOMContentLoaded', () => {
                 </div>
             `).join('');
 
-            devLogContent.innerHTML = logsHtml + cursorHtml;
+            const block = document.createElement('div');
+            block.className = 'devlog-github';
+            block.innerHTML = `<div class="devlog-divider">$ git log --remote github.com/${username} -n ${logs.length}</div>` + logsHtml;
+
+            const cursor = devLogContent.querySelector('.flash-cursor');
+            devLogContent.insertBefore(block, cursor);
         };
 
         const fetchGitHubActivity = async () => {
-            const cacheKey = 'github_devlog_cache_v3';
+            const cacheKey = 'github_devlog_cache_v4';
             // Check cache
             const cached = localStorage.getItem(cacheKey);
             if (cached) {
@@ -912,20 +1008,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 console.log('DevLog: Push events:', pushEvents);
 
                 if (pushEvents.length === 0) {
-                    // No public pushes found - Show message instead of static data
-                    devLogContent.innerHTML = `
-                        <div class="log-entry">
-                            <span class="log-status status-wip">INFO</span>
-                            <span class="log-msg">No recent public activity found on GitHub.</span>
-                        </div>
-                        <div class="log-entry flash-cursor" style="margin-top: 1rem;">
-                            <span class="cmd">➜</span> <span class="cursor">_</span>
-                        </div>`;
+                    // No recent public pushes: keep the hand-written milestones from index.html.
+                    console.log('DevLog: No recent public pushes, keeping static milestones.');
                     return;
                 }
 
-                // Take recent 5
-                const recentPushes = pushEvents.slice(0, 5);
+                // Take the 3 most recent (the milestones above already fill most of the panel)
+                const recentPushes = pushEvents.slice(0, 3);
 
                 const logs = await Promise.all(recentPushes.map(async event => {
                     const repoName = event.repo.name.replace(`${username}/`, '');
@@ -986,16 +1075,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 renderDevLog(logs);
 
             } catch (error) {
-                console.warn('DevLog fetch failed:', error);
-                // Show Error in UI
-                devLogContent.innerHTML = `
-                    <div class="log-entry">
-                        <span class="log-status status-fix">ERR</span>
-                        <span class="log-msg">Failed to load GitHub activity: ${error.message}</span>
-                    </div>
-                    <div class="log-entry flash-cursor" style="margin-top: 1rem;">
-                        <span class="cmd">➜</span> <span class="cursor">_</span>
-                    </div>`;
+                // Visitors should not see an API error: keep the static milestones instead.
+                console.warn('DevLog fetch failed, keeping static milestones:', error);
             }
         };
 
